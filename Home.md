@@ -79,8 +79,12 @@ Notes: Thanks to the [diasurgical](https://github.com/diasurgical/devilutionX) t
 Instructions: Dinothawr files are already included and ready to go.  Just start Dinothawr from Ports in the emulationstation menu. \
 Notes: Thanks to [Themaister](https://github.com/Themaister/Dinothawr) for creating this game and thanks to [Libretro](https://github.com/libretro/Dinothawr) for adding this as a retroarch core.
 
+### Doom 3 (RG552 Only) (Available through [PortMaster](https://github.com/christianhaitian/arkos/wiki/PortMaster))
+Instructions: You need to add your own full game pak files to the ports/doom3/base folder. Then you should be able to launch Doom3 from Ports in the emulationStation menu.
+Notes: Thanks to [Gabriel Cuvillier](https://github.com/gabrielcuvillier/d3wasm) for the d3wasm engine. Also thanks to brooksytech for the porting and packaging for portmaster.
+
 ### Duke Nukem 3D (Available through [PortMaster](https://github.com/christianhaitian/arkos/wiki/PortMaster))
-Instructions: You'll need to add your own full version duke3d.grp and duke.rts Duke Nukem 3D Atomic files to the ports/rednukem/gamedata folder.  Then just start Duke Nukem 3D from Ports in the Emulationstation. \
+Instructions: You'll need to add your own full version DUKE3D.GRP and DUKE.RTS Duke Nukem 3D Atomic files to the ports/rednukem/gamedata folder.  Then just start Duke Nukem 3D from Ports in the Emulationstation. \
 Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for the rk3326 platform.
 
 ### Exhumed (aka PowerSlave) (Available through [PortMaster](https://github.com/christianhaitian/arkos/wiki/PortMaster))
@@ -219,6 +223,10 @@ Notes: Thanks to [AlisterT](https://github.com/AlisterT/openjazz) for creating t
 ### OpenOMF (Available through [PortMaster](https://github.com/christianhaitian/arkos/wiki/PortMaster))
 Instructions: OpenOMF files are already included and ready to go.  Just start Openomf from Ports in the emulationstation menu. \
 Notes: Thanks to [omf2097 team](https://github.com/omf2097/openomf) for creating this opensource port.  Also thanks to Cebion for the porting work for the rk3326 platform.
+
+### OpenTTD (Available through [PortMaster](https://github.com/christianhaitian/arkos/wiki/PortMaster))
+Instructions: OpenTTD files are already included and ready to go.  Just start Openttd from Ports in the emulationstation menu. \
+Notes: Thanks to [OpenTTD team](https://github.com/OpenTTD/OpenTTD) for creating this opensource port.  Also thanks to Cebion and romadu for the porting work for the rk3326 platform.
 
 ### OpenTyrian (Available through [PortMaster](https://github.com/christianhaitian/arkos/wiki/PortMaster))
 Instructions: OpenTyrian 2.1 files are already included as they were made freeware sometime ago.  Just start OpenTyrian from Ports in the Emulationstation. \
