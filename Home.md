@@ -110,7 +110,7 @@ Thanks to ptitSeb for box86 (https://github.com/ptitSeb/box86) \
 Thanks to JohnnyonFlame for gl4es and the the necessary packaging to allow this game to run on ArkOS. (https://github.com/JohnnyonFlame/gl4es/tree/sk_hacks) \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
-### Half-Life 1 (RG351P/M Only) 
+### Half-Life 1 (ArkOS Final on RG351P/M Only.  Not available via PortMaster due to technical issues with this port.) 
 Instructions: Only works with the full version of Half life 1.
 
 1. Copy the valve folder from your steam game folder or other source into /roms/ports/Half-Life.
